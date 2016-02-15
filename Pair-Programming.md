@@ -1,0 +1,13 @@
+Pair programming is exactly exactly as its name would suggest, two programmers working together on the same task.  Often referred to as collaborative programming,  developers work alongside one another while sharing a workstation. Several benefits have been linked to the practice, while its critics argue that its effectiveness isn’t that much greater than that of the traditional means of programming.[1]
+	
+The age old argument that two heads are better than one holds true for the vast majority of subjects, programming being no exception. While the programmers go about completing their task, one commonly assumes the role as the driver and the other as the navigator, frequently switching back and forth. By doing so, they are able to divide responsibilities allowing for more focus of their attention on the task at hand. The benefits can be seen in everything from team communication and satisfaction to simple economics and design quality.[2]
+
+
+
+
+
+
+
+[1] http://collaboration.csc.ncsu.edu/laurie/Papers/XPSardinia.PDF
+
+[2] https://en.wikipedia.org/wiki/Pair_programming
